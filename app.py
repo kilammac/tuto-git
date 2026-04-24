@@ -6,6 +6,8 @@ def add_task(task):
 
 
 def show_tasks():
+    if not tasks:
+        print("Aucune tâche")
     for i, task in enumerate(tasks):
         print(f"{i + 1}. {task}")
 
